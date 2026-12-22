@@ -531,9 +531,8 @@ public class DefaultProgramIndicatorSubqueryBuilder implements ProgramIndicatorS
 
   /**
    * Builds the LEFT JOIN clause string for the value CTEs referenced by this indicator, based on
-   * their type.
-   * Reads definitions directly from the populated CteContext. Refactored for improved readability
-   * and reduced cognitive complexity.
+   * their type. Reads definitions directly from the populated CteContext. Refactored for improved
+   * readability and reduced cognitive complexity.
    *
    * @param cteContext The CTE context containing definitions.
    * @param valueAliases Value CTEs referenced by this indicator's expression or filter.
